@@ -1,0 +1,10 @@
+com\example\LoginServlet.class
+com\example\entity\User.class
+com\example\utils\XJdbc.class
+com\example\FavoriteServlet.class
+com\example\dao\UserDao.class
+com\example\HomeServlet.class
+com\example\RegisterServlet.class
+com\example\dao\VideoDao.class
+com\example\ActionServlet.class
+com\example\entity\Video.class
